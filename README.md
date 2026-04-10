@@ -12,7 +12,7 @@
 
 <!-- Social badges -->
 <p>
-  <a href="https://www.linkedin.com/in/alaa-khury">
+  <a href="https://www.linkedin.com/in/alaakhoury/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:alaa.khury@databricks.com">
@@ -103,7 +103,7 @@ Whether you're a customer exploring Databricks, an engineer building on the plat
 > *"Data is the new oil. The Lakehouse is the refinery."*
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/alaa-khury">
+  <a href="https://www.linkedin.com/in/alaakhoury/">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
